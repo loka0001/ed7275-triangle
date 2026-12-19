@@ -4,7 +4,7 @@ Firmware for the ED-7275 three-wheel omni-directional mobile robot (ATmega128 wi
 
 ## Team Members
 
-- Ahmed Nasr Elmemy
+- Ahmed Nasr ALmemy
 - Mohamed Ahmed Hassan Abo Younes
 - Malek Sobhy Obieda
 - Yousef Ahmed Abdulhaleem
