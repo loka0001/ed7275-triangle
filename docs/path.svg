@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="system-ui,sans-serif" role="img" aria-label="Triangle path: three equal sides, each driven by two wheels in opposite directions">
+  <rect width="640" height="420" rx="14" fill="#111a2e"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5eead4"/></marker></defs>
+  <g stroke="#5eead4" stroke-width="4" fill="none" marker-end="url(#a)">
+    <path d="M175 330 L453 330"/>
+    <path d="M465 322 L327 83"/>
+    <path d="M313 83 L175 322"/>
+  </g>
+  <g fill="#dbe4ff" font-size="16" text-anchor="middle">
+    <text x="320" y="362">Side 1:  M0 +1157,  M1 −1157,  M2 idle</text>
+    <text x="520" y="190">Side 2</text><text x="520" y="214" font-size="14" fill="#8b98b8">M1 +1157, M2 −1157</text>
+    <text x="122" y="190">Side 3</text><text x="122" y="214" font-size="14" fill="#8b98b8">M2 +1157, M0 −1157</text>
+    <text x="320" y="44" font-size="19">Three equal legs, no rotation (encoder counts)</text>
+  </g>
+  <circle cx="165" cy="330" r="7" fill="#fbbf24"/><text x="165" y="392" fill="#fbbf24" font-size="14" text-anchor="middle">start / end</text>
+</svg>
